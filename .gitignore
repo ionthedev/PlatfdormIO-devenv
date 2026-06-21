@@ -1,3 +1,14 @@
+.direnv/
+.devenv/
+.pio/
+.cache/
+compile_commands.json
+*.elf
+*.bin
+*.hex
+*.map
+*.uf2
+
 # Prerequisites
 *.d
 
